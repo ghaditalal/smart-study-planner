@@ -45,7 +45,7 @@ This helps students focus on more urgent and difficult tasks first.
 ## 📷 Screenshots
 
 ### Homepage
-![Homepage](screenshots/home.png)
+![Homepage](screenshots/homepage.png)
 
 ### Login Page
 ![Login](screenshots/login.png)
